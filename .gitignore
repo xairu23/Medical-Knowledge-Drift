@@ -1,0 +1,33 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated audit outputs and reports - keep personal runs out of Git.
+local_runs/
+*_citations.csv
+*_external_claims.csv
+*_external_linked_citations.csv
+*_report.html
+*_state.json
+*_topic_state.json
+*_topic.json
+*_topic.csv
+audit.json
+audit_state.json
+audit_topic_state.json
+
+# Local caches and temporary files.
+.cache/
+cache/
+.fastembed_model_cache/
+.drift_verdict_cache/
+.evidence_search_cache.json
+.paper_audit_cache.json
+.resolve_source_cache.json
+.semanticscholar_cooldown.json
+openalex_recheck_needed.jsonl
+*.tmp
+*.log
