@@ -64,7 +64,7 @@ GEMINI_API_KEY=paste_your_own_key_here
 
 3. Save `.env`.
 
-You do not need to fill every setting in the file. Start with `GEMINI_API_KEY`. Other provider settings are only needed when you select those providers or enable features that use them.
+You do not need to fill every setting in the file. Start with `GEMINI_API_KEY`. Also set `CONTACT_EMAIL` to your own email address: the tool sends it to the public literature APIs it queries, as their usage rules ask. Other provider settings are only needed when you select those providers or enable features that use them.
 
 **Never share your `.env` file or upload it to GitHub.** The repository's `.gitignore` excludes it, but always check what you are about to commit.
 
