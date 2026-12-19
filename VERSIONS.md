@@ -1,6 +1,6 @@
 # Code provenance
 
-This note records source-code history relevant to the research paper. It is not a dataset or a collection of the study's results.
+This note records source-code history relevant to the research paper. The study's results are in [results/](results/).
 
 | Stage | Description |
 |---|---|
@@ -27,4 +27,4 @@ The two files differ only in comment text. Their parsed Python abstract syntax t
 
 The methodology-version field in the study records is 2.25. It does not identify the unsaved code used for pages 1–26.
 
-This repository is organized for new users to run their own audits. It intentionally excludes the author's page lists, study data, validation labels, model outputs, run logs, caches and generated reports.
+This repository is organized for new users to run their own audits. The author's study results are kept apart in [results/](results/); run logs, caches and generated reports are not included.
