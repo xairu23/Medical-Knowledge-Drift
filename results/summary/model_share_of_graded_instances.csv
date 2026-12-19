@@ -1,0 +1,9 @@
+provider,model,graded_instances,share_percent
+gemini_secondary,gemini-3.1-flash-lite,34363,39.2
+gemini,gemini-3.5-flash-lite,28178,32.1
+nvidia,meta/muse-glimmer-30b,11460,13.1
+groq_secondary,qwen/qwen3.8-27b,7034,8.0
+cloudflare,@cf/mistralai/mistral-small-3.1-24b-instruct,4335,4.9
+groq,openai/gpt-oss-120b,2258,2.6
+gemini,gemini-3.1-flash-lite,18,0.0
+gemini,openai/gpt-oss-120b,1,0.0

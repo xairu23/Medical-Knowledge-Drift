@@ -1,0 +1,57 @@
+SOURCE OF THE 125 PAGES
+
+Header of the saved sample file (study_sample_125.txt), written by the sampling command:
+  # Pre-registered sample — DO NOT EDIT AFTER RUNNING THE STUDY
+  # Category: Category:Wikipedia medicine articles ready to translate
+  # Requested n: 125, seed: 42
+  # Size filter: only pages >= 20000 wikitext bytes were eligible
+  # Generated: 2026-09-02T18:57:43.802305+00:00
+  # Actual sample size: 125 (category may have fewer eligible members than requested)
+
+Category link: https://en.wikipedia.org/wiki/Category:Wikipedia_medicine_articles_ready_to_translate
+(Formed from the category name. The saved files hold the name, not this URL.)
+
+How they were picked: category members in the main namespace (cmnamespace 0); only pages of at least
+20,000 wikitext bytes; random.Random(42).sample of 125; then sorted by title.
+
+Not recorded: the full list of category members and their page sizes on the sampling date, so the draw
+cannot be replayed exactly (category membership and page sizes change over time).
+
+Selection code, quoted from citation_auditor.py lines 15614-15651 of this repository:
+
+def sample_wikipedia_category_pages(category: str, n: int, seed: int, min_length: int = 0) -> List[str]:
+    """Pull every article in a Wikipedia category (paginated), optionally
+    filter to ones at least min_length wikitext bytes (a cheap, objective
+    size proxy — see _fetch_wikipedia_page_lengths for why this doesn't
+    reintroduce cherry-picking), then draw a fixed-seed random sample of n
+    from what's left. Same seed + same category membership + same
+    min_length at the time of running = the same sample, so this stays
+    reproducible by anyone re-running it (category membership and article
+    lengths can both drift over time — that's Wikipedia's editing, not
+    this function)."""
+    import random
+
+    members: List[str] = []
+    cmcontinue = None
+    while True:
+        params = {
+            "action": "query", "list": "categorymembers", "cmtitle": category,
+            "cmlimit": "500", "cmnamespace": "0", "format": "json",
+        }
+        if cmcontinue:
+            params["cmcontinue"] = cmcontinue
+        response = http_get("https://en.wikipedia.org/w/api.php", params=params)
+        if response is None or response.status_code != 200:
+            break
+        data = response.json()
+        members.extend(m["title"] for m in data.get("query", {}).get("categorymembers", []))
+        cmcontinue = data.get("continue", {}).get("cmcontinue")
+        if not cmcontinue:
+            break
+
+    if min_length > 0 and members:
+        lengths = _fetch_wikipedia_page_lengths(members)
+        members = [title for title in members if lengths.get(title, 0) >= min_length]
+
+    rng = random.Random(seed)
+    return sorted(rng.sample(members, min(n, len(members))))

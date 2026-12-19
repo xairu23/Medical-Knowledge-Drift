@@ -1,0 +1,26 @@
+RECONCILIATION (built from the pair_ids in flagged_pairs.csv, review_cards.csv, blind_check.csv)
+'Reviewed' means an answer was given. A card shown but left blank does not count.
+Total distinct flagged pairs: 337
+Flagged pairs with at least one review card: 306
+Flagged pairs with at least one ANSWERED review card: 305
+Flagged pairs reviewed only in the blind check: 27
+  27: 08c6822e1c5f3ded, 1a4f4ed33dce7472, 1da9f98653a13b33, 3c24865007bf7075, 5b42399cb2efdba9, 5b64aecd6e8ae89e, 5d388d293d534ae4, 5df9007336afbb44, 6bad57720e653f09, 75868c22f66c1735, 75dfb994fa3d64a0, 8741ee9feb974a92, 8beb3e2c2bc491f3, 917f649b93866c34, 931a1b76597b965f, 947fb34b425efc2f, 9d4ad521d6bcfef2, a340ad6aab86ca32, aa2539a36c004c34, af34091c9e718695, b2d592dff2af449a, b594027962860b1e, b90cf3ae94cab4dd, ce35000aae78f2ff, e47e4014d6faf789, ed6b38ea5ca5ca1c, f8437cf7ec917000
+Flagged pairs reviewed in BOTH the blind check and a review card: 1
+Pairs on more than one review card: 0
+Flagged pairs never reviewed: 5: 03cc8ab5d65fcf04, 14bc8811192d26f8, 6a8f62cc2735a0f9, 841db53951eb334d, d3abd1655908e487
+  03cc8ab5d65fcf04 | Spironolactone | cards none
+  14bc8811192d26f8 | Metformin | cards none
+  6a8f62cc2735a0f9 | Modafinil | cards none
+  841db53951eb334d | Spironolactone | cards none
+  d3abd1655908e487 | Patellar dislocation | cards [266]
+Cards whose pair could not be established: 0 []
+Blind-check rows whose pair could not be established: 1 ['T197']
+Check: 305 + 27 + 5 = 337 (should equal 337)
+
+PART 2 (cards 59-306, six options)
+Answered cards: 247; unique pairs among them: 247
+CONTRADICTS per card: 65
+CONTRADICTS per unique pair (every card of the pair says CONTRADICTS): 65
+Pairs with several part-2 cards, with all answers:
+  none
+Answer counts per card: {'NOT_ADDRESSED': 51, 'SUPPORTS': 59, 'CONTRADICTS': 65, 'PARTIALLY_SUPPORTS': 23, 'CANT_JUDGE': 47, 'UNRELATED': 2}

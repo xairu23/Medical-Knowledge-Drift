@@ -1,0 +1,7 @@
+model,correct,questions,percent
+qwen/qwen3.8-27b,250,300,83.3
+gemini-3.1-flash-lite,242,300,80.7
+meta/muse-glimmer-30b,242,300,80.7
+openai/gpt-oss-120b,238,295,80.7
+@cf/mistralai/mistral-small-3.1-24b-instruct,228,300,76.0
+gemini-3.5-flash-lite (SciFact only),70,85,82.4

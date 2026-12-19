@@ -4,9 +4,13 @@
 
 Medical Knowledge Drift is a Python tool for auditing citations on medical Wikipedia pages. It retrieves cited sources, checks whether the retrieved text supports the Wikipedia statement, and can optionally search for newer evidence.
 
-This repository is a **software tool for running your own audits**. It does not include the author's selected study pages, study data, result tables, human labels, AI labels, run logs, caches, or generated reports. Choose the Wikipedia pages you want to examine; the outputs from your run are created on your own computer.
+This repository is a **software tool for running your own audits**. The author's study results are kept apart in [results/](results/) and are not needed to run the tool. Choose the Wikipedia pages you want to examine; the outputs from your run are created on your own computer.
 
 > The tool's AI verdicts are automated assessments of retrieved text. They are not human judgments, do not establish clinical truth, and should not be used as medical advice.
+
+## Study results
+
+The results of the author's study are in [results/](results/), separate from the tool. See [results/README.md](results/README.md) for how to read them.
 
 ## 1. Download and open the project
 
@@ -152,7 +156,7 @@ All generated files should stay in `local_runs/`. That folder is excluded by `.g
 - Results depend on which pages you choose, the Wikipedia revision and the retrieved source text available when you run the tool.
 - Automated checks can be wrong or incomplete. A result that a citation supports a sentence does not prove the sentence is clinically true.
 - Some features depend on third-party APIs, which can change, rate-limit requests or charge for usage.
-- The preserved code history used in the original study is described in [VERSIONS.md](VERSIONS.md). This repository does not contain the original study's data or output files and is intended to let others run their own audits.
+- The preserved code history used in the original study is described in [VERSIONS.md](VERSIONS.md). The study's results are in [results/](results/), separate from the tool.
 
 ## License
 

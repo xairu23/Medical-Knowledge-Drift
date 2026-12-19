@@ -1,0 +1,15 @@
+number,value_from_labels_files,paper_section
+pages,125,3.1
+citation instances,230039,3.1
+distinct pairs,29111,"3.1, 4.1"
+pairs with mixed outcomes across instances,1115,"4.1, 4.4"
+pairs with one outcome,27996,4.1
+"graded pairs (five labels, unanimous)",11230,"4.1, 4.2"
+graded citation instances,87647,3.3
+CONTRADICTS instances,1796,4.3
+pairs labelled CONTRADICTS at least once,337,4.3
+pages with such a pair,86,4.3
+pairs CONTRADICTS in every graded instance,259,4.3
+pairs CONTRADICTS in every instance,249,4.3
+repeated pairs with every instance graded,7143,4.4
+"of those, pairs with different labels",780,4.4

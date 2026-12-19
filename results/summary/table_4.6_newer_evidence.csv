@@ -1,0 +1,9 @@
+Result,"Pages 1–26, before de-duplication (4,585 pairs)","Pages 27–125, after de-duplication (24,526 pairs)"
+NO_DRIFT,"1,808 (39.4%)","12,856 (52.4%)"
+INSUFFICIENT_EVIDENCE,"1,758 (38.3%)","9,946 (40.6%)"
+Newer evidence contradicts,44 (1.0%),471 (1.9%)
+NO_NEWER_EVIDENCE_FOUND,92 (2.0%),418 (1.7%)
+PARTIALLY_OUTDATED,22 (0.5%),330 (1.3%)
+UPDATED,11 (0.2%),129 (0.5%)
+ERROR,16 (0.3%),167 (0.7%)
+Pairs with mixed labels on repeated rows (share of all pairs),834 (18.2%),209 (0.9%)

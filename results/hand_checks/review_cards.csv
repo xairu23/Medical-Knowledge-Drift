@@ -1,0 +1,307 @@
+card_number,part,pair_id,my_answer,answer_scale,comment,pair_on_more_than_one_card,card_id,answer_source
+1,1,2b5c2c9fc5f5479e,NO_CLASH,3,,no,C001,recovered from a saved printout
+2,1,f2ecacdb7a6423b9,UNSURE,3,,no,C002,recovered from a saved printout
+3,1,77fa4fa6352ce771,CLASH,3,,no,C003,recovered from a saved printout
+4,1,e22a9c0b1ccffc61,UNSURE,3,,no,C004,recovered from a saved printout
+5,1,965a748cba54aadc,NO_CLASH,3,,no,C005,recovered from a saved printout
+6,1,015974408854f1e4,NO_CLASH,3,,no,C006,recovered from a saved printout
+7,1,986f33795ee93eeb,NO_CLASH,3,,no,C007,recovered from a saved printout
+8,1,7db3f3b687460075,NO_CLASH,3,,no,C009,recovered from a saved printout
+9,1,61eab6c3a0a5eb6c,UNSURE,3,,no,C010,recovered from a saved printout
+10,1,8fd044889ca2ae75,NO_CLASH,3,,no,C011,recovered from a saved printout
+11,1,ffd05ba53831bb2b,UNSURE,3,it depends if g=0.60 is significant in term of pain reuction then yes its different,no,C012,recovered from a saved printout
+12,1,405e7e8cf1470aa5,UNSURE,3,leaning toward contradicts,no,C013,recovered from a saved printout
+13,1,15d1d6b38b92a79e,,3,,no,C014,"answered, but the value was not found in saved files"
+14,1,1917567c39228acc,,3,,no,C015,"answered, but the value was not found in saved files"
+15,1,fb6dde285ac32bbb,,3,,no,C016,"answered, but the value was not found in saved files"
+16,1,375ea5a9892a25c7,,3,,no,C017,"answered, but the value was not found in saved files"
+17,1,948cb2bb64e3266f,UNSURE,3,,no,C019,recovered from a saved printout
+18,1,35d62ca9fb44e7d6,UNSURE,3,leaning toward yes,no,C020,recovered from a saved printout
+19,1,fc90412a50e16044,,3,,no,C021,"answered, but the value was not found in saved files"
+20,1,4a9e2e7337ecf09a,,3,,no,C022,"answered, but the value was not found in saved files"
+21,1,bf9741214b82940a,,3,,no,C023,"answered, but the value was not found in saved files"
+22,1,97a0043f21a145b4,,3,,no,C025,"answered, but the value was not found in saved files"
+23,1,1f7a828f8daf6f74,,3,,no,C026,"answered, but the value was not found in saved files"
+24,1,3c53657b1c6644df,,3,,no,C028,"answered, but the value was not found in saved files"
+25,1,90ddc8c50b092496,,3,,no,C029,"answered, but the value was not found in saved files"
+26,1,88ce47664212f010,,3,,no,C030,"answered, but the value was not found in saved files"
+27,1,be43598db392785b,NO_CLASH,3,,no,C031,recovered from a saved printout
+28,1,a098cdc7f5429536,,3,,no,C032,"answered, but the value was not found in saved files"
+29,1,31877d0ad0741286,NO_CLASH,3,,no,C033,recovered from a saved printout
+30,1,8c06260720f65a12,,3,,no,C034,"answered, but the value was not found in saved files"
+31,1,c855359d8820dbdb,NO_CLASH,3,not completly sure,no,C035,recovered from a saved printout
+32,1,9a71d26848eb5f22,,3,,no,C037,"answered, but the value was not found in saved files"
+33,1,9ab3c369f25cff50,,3,,no,C038,"answered, but the value was not found in saved files"
+34,1,55ef6d5e04d9dec2,,3,,no,C040,"answered, but the value was not found in saved files"
+35,1,6d329301559ca184,CLASH,3,idk learning toward contradicts,no,C041,recovered from a saved printout
+36,1,8d0eebcc9ae626a7,UNSURE,3,check entire source before backing tbh idk it seems weird because it says that sertraline is weak,no,C043,recovered from a saved printout
+37,1,ebb8494478c78530,,3,,no,C044,"answered, but the value was not found in saved files"
+38,1,417acb579eae9864,,3,,no,C045,"answered, but the value was not found in saved files"
+39,1,8a63f5d2174dcb23,,3,,no,C046,"answered, but the value was not found in saved files"
+40,1,1617f85d7e82c903,,3,,no,C047,"answered, but the value was not found in saved files"
+41,1,a9be527f6fb362f8,NO_CLASH,3,,no,C048,recovered from a saved printout
+42,1,9e84c0d3750f1ca8,UNSURE,3,,no,C049,recovered from a saved printout
+43,1,e07ebae3759db8f9,UNSURE,3,,no,C050,recovered from a saved printout
+44,1,12bcf5703f0b727c,,3,,no,C051,"answered, but the value was not found in saved files"
+45,1,334905d9b5d68bd8,NO_CLASH,3,,no,C052,recovered from a saved printout
+46,1,b55d176315a2cf57,NO_CLASH,3,,no,C053,recovered from a saved printout
+47,1,3d68414d187530e7,,3,,no,C054,"answered, but the value was not found in saved files"
+48,1,c89e40dc6a145885,,3,,no,C055,"answered, but the value was not found in saved files"
+49,1,8b3125144f3a3202,,3,,no,C056,"answered, but the value was not found in saved files"
+50,1,128fd7fc102cb2a2,,3,,no,C057,"answered, but the value was not found in saved files"
+51,1,6210a6f19721d913,UNSURE,3,,no,C059,recovered from a saved printout
+52,1,4283952f44c07f29,NO_CLASH,3,,no,C060,recovered from a saved printout
+53,1,476667e2c91fa933,,3,,no,C061,"answered, but the value was not found in saved files"
+54,1,b9746a6ac12c456b,UNSURE,3,,no,C062,recovered from a saved printout
+55,1,c328e3b04b8de416,UNSURE,3,,no,C063,recovered from a saved printout
+56,1,0ce510f0527ddbd3,NO_CLASH,3,,no,C064,recovered from a saved printout
+57,1,92f3fcf1e603ddde,UNSURE,3,,no,C065,recovered from a saved printout
+58,1,a7c44cae29970dab,UNSURE,3,,no,C066,recovered from a saved printout
+59,2,d56246cee3f6e227,NOT_ADDRESSED,6,,no,C067,labels_contradicts_part2.csv
+60,2,3e9c80a63d11750d,SUPPORTS,6,,no,C068,labels_contradicts_part2.csv
+61,2,66691d68aa496b61,CONTRADICTS,6,,no,C069,labels_contradicts_part2.csv
+62,2,6db6460e1a05078a,PARTIALLY_SUPPORTS,6,,no,C070,labels_contradicts_part2.csv
+63,2,760b216c5b3eb9bd,PARTIALLY_SUPPORTS,6,only the year is wrong not the other things tho,no,C071,labels_contradicts_part2.csv
+64,2,b5eec7262e592eb2,CANT_JUDGE,6,i mean it contradicts but it doesn't clearly say wich drug cleared but i would go for a contradiction,no,C072,labels_contradicts_part2.csv
+65,2,49b35553047e8950,PARTIALLY_SUPPORTS,6,,no,C073,labels_contradicts_part2.csv
+66,2,62ee4aab0eab713f,NOT_ADDRESSED,6,,no,C074,labels_contradicts_part2.csv
+67,2,ed7f0bb35a2f0b0d,CANT_JUDGE,6,idk this is kinda confusing tbh,no,C075,labels_contradicts_part2.csv
+68,2,69a530fd177846ed,CANT_JUDGE,6,idk here is a tretement but not really treatement so check again if cure means treatement then its not wrong if it is different then it obviously is wrong,no,C076,labels_contradicts_part2.csv
+69,2,0f56190584590663,CONTRADICTS,6,,no,C077,labels_contradicts_part2.csv
+70,2,c03b01388816c2dc,CONTRADICTS,6,,no,C078,labels_contradicts_part2.csv
+71,2,7802432576af5f5f,UNRELATED,6,,no,C079,labels_contradicts_part2.csv
+72,2,516b5ed0944fea31,SUPPORTS,6,kinda confusing but i would go as yes convince me eitherwise i guess,no,C080,labels_contradicts_part2.csv
+73,2,966e14f0078d7e40,SUPPORTS,6,,no,C081,labels_contradicts_part2.csv
+74,2,d6a6d6c9ed59f963,SUPPORTS,6,,no,C082,labels_contradicts_part2.csv
+75,2,f777cdb267a79f86,PARTIALLY_SUPPORTS,6,,no,C083,labels_contradicts_part2.csv
+76,2,75ed866664fa82d5,SUPPORTS,6,,no,C084,labels_contradicts_part2.csv
+77,2,c40c913eeba9e86a,SUPPORTS,6,small difference but i don't know if we should count it,no,C086,labels_contradicts_part2.csv
+78,2,948f3a3a30f66103,CANT_JUDGE,6,,no,C087,labels_contradicts_part2.csv
+79,2,dcb494ad29b2486f,SUPPORTS,6,,no,C088,labels_contradicts_part2.csv
+80,2,e8691cd8440cfaa9,NOT_ADDRESSED,6,,no,C089,labels_contradicts_part2.csv
+81,2,048d72168a19341c,CANT_JUDGE,6,,no,C091,labels_contradicts_part2.csv
+82,2,a40a8e6068671fac,SUPPORTS,6,,no,C093,labels_contradicts_part2.csv
+83,2,4c965a42856b92ce,CONTRADICTS,6,,no,C094,labels_contradicts_part2.csv
+84,2,5950b7b57e387ee9,SUPPORTS,6,,no,C095,labels_contradicts_part2.csv
+85,2,7442746400b5e8ed,SUPPORTS,6,,no,C096,labels_contradicts_part2.csv
+86,2,ebea43c1abced59d,SUPPORTS,6,,no,C097,labels_contradicts_part2.csv
+87,2,1ea61a8c8e7272b1,CANT_JUDGE,6,,no,C098,labels_contradicts_part2.csv
+88,2,516faaaa0e257314,SUPPORTS,6,,no,C099,labels_contradicts_part2.csv
+89,2,56348042395eb613,CANT_JUDGE,6,,no,C100,labels_contradicts_part2.csv
+90,2,ff36c9500e4e131e,CONTRADICTS,6,,no,C101,labels_contradicts_part2.csv
+91,2,e6fa0ab5c817d070,NOT_ADDRESSED,6,,no,C102,labels_contradicts_part2.csv
+92,2,ec77f5f500fe2795,CONTRADICTS,6,,no,C103,labels_contradicts_part2.csv
+93,2,9dcec9d4a90cc4e1,CANT_JUDGE,6,,no,C104,labels_contradicts_part2.csv
+94,2,f2bd9945ad9dd4b7,CANT_JUDGE,6,,no,C105,labels_contradicts_part2.csv
+95,2,3bfa99cb0be136b0,PARTIALLY_SUPPORTS,6,,no,C107,labels_contradicts_part2.csv
+96,2,5e524be03f86e50e,CANT_JUDGE,6,,no,C108,labels_contradicts_part2.csv
+97,2,0ad32104e6072f47,CONTRADICTS,6,,no,C110,labels_contradicts_part2.csv
+98,2,0d4a0e06c323ead0,CANT_JUDGE,6,,no,C111,labels_contradicts_part2.csv
+99,2,ebc7eb9937203481,PARTIALLY_SUPPORTS,6,,no,C112,labels_contradicts_part2.csv
+100,2,6d961ce7fc4293cf,SUPPORTS,6,,no,C113,labels_contradicts_part2.csv
+101,2,c19d807297763094,SUPPORTS,6,,no,C114,labels_contradicts_part2.csv
+102,2,0daf568c12d2cb76,NOT_ADDRESSED,6,,no,C115,labels_contradicts_part2.csv
+103,2,4e75a3f09c6a0ba3,NOT_ADDRESSED,6,,no,C116,labels_contradicts_part2.csv
+104,2,6ce49b6dfd93c426,SUPPORTS,6,,no,C117,labels_contradicts_part2.csv
+105,2,2252750d9cd90753,SUPPORTS,6,,no,C118,labels_contradicts_part2.csv
+106,2,1c19165cae3c25df,NOT_ADDRESSED,6,,no,C119,labels_contradicts_part2.csv
+107,2,3e9e93e4fc63ddbf,NOT_ADDRESSED,6,,no,C120,labels_contradicts_part2.csv
+108,2,08f393c910022775,CONTRADICTS,6,,no,C121,labels_contradicts_part2.csv
+109,2,16afc635afed3964,SUPPORTS,6,,no,C122,labels_contradicts_part2.csv
+110,2,1dd401058781de05,CANT_JUDGE,6,,no,C123,labels_contradicts_part2.csv
+111,2,ad98ebc3c4325d93,CONTRADICTS,6,,no,C124,labels_contradicts_part2.csv
+112,2,f1ec1c0d2ecf8fed,PARTIALLY_SUPPORTS,6,,no,C125,labels_contradicts_part2.csv
+113,2,73993b50133c7c04,SUPPORTS,6,,no,C126,labels_contradicts_part2.csv
+114,2,47c8188cb1e3eade,PARTIALLY_SUPPORTS,6,,no,C127,labels_contradicts_part2.csv
+115,2,5d316ffc750f0104,SUPPORTS,6,,no,C128,labels_contradicts_part2.csv
+116,2,cf8620d430c738e8,NOT_ADDRESSED,6,,no,C129,labels_contradicts_part2.csv
+117,2,7ebbff7e0e9c44a1,SUPPORTS,6,,no,C130,labels_contradicts_part2.csv
+118,2,cea8319ad31d65db,SUPPORTS,6,,no,C131,labels_contradicts_part2.csv
+119,2,84d51ad4bbe62710,CONTRADICTS,6,,no,C132,labels_contradicts_part2.csv
+120,2,4ab04e5e73c23814,SUPPORTS,6,,no,C133,labels_contradicts_part2.csv
+121,2,01d27cfe158a3584,SUPPORTS,6,,no,C136,labels_contradicts_part2.csv
+122,2,131e27877363663e,NOT_ADDRESSED,6,,no,C138,labels_contradicts_part2.csv
+123,2,b61170db42febf8d,CANT_JUDGE,6,,no,C139,labels_contradicts_part2.csv
+124,2,665a0e146a8b591e,CONTRADICTS,6,,no,C140,labels_contradicts_part2.csv
+125,2,a0e15fbaacf10a82,CONTRADICTS,6,,no,C141,labels_contradicts_part2.csv
+126,2,0bf3368db8f6946c,NOT_ADDRESSED,6,,no,C142,labels_contradicts_part2.csv
+127,2,442b3b1ec4df7162,SUPPORTS,6,,no,C143,labels_contradicts_part2.csv
+128,2,18525ac128e1dc79,CONTRADICTS,6,,no,C144,labels_contradicts_part2.csv
+129,2,0602a66da09ccba9,NOT_ADDRESSED,6,,no,C145,labels_contradicts_part2.csv
+130,2,03c769a0ad3d441b,NOT_ADDRESSED,6,,no,C146,labels_contradicts_part2.csv
+131,2,1593a13c3b353ca4,CONTRADICTS,6,,no,C147,labels_contradicts_part2.csv
+132,2,cd49dece86062331,CONTRADICTS,6,,no,C148,labels_contradicts_part2.csv
+133,2,c02ec38d79349f2c,SUPPORTS,6,,no,C149,labels_contradicts_part2.csv
+134,2,487d717004715a2d,CANT_JUDGE,6,,no,C150,labels_contradicts_part2.csv
+135,2,4bde68cc97e7f365,SUPPORTS,6,,no,C151,labels_contradicts_part2.csv
+136,2,8ebde2230157177f,PARTIALLY_SUPPORTS,6,,no,C152,labels_contradicts_part2.csv
+137,2,a1c5cd564342f71b,CONTRADICTS,6,,no,C153,labels_contradicts_part2.csv
+138,2,2253d0446c5b19c6,SUPPORTS,6,,no,C154,labels_contradicts_part2.csv
+139,2,858761800a4a2867,CONTRADICTS,6,but only the year,no,C155,labels_contradicts_part2.csv
+140,2,c088b655f3f435aa,NOT_ADDRESSED,6,,no,C157,labels_contradicts_part2.csv
+141,2,54315c97da0de896,SUPPORTS,6,,no,C158,labels_contradicts_part2.csv
+142,2,c49e863b6c07da9b,CANT_JUDGE,6,,no,C159,labels_contradicts_part2.csv
+143,2,d0414ce05d073d36,NOT_ADDRESSED,6,,no,C160,labels_contradicts_part2.csv
+144,2,8a8927d2d8f0cfac,PARTIALLY_SUPPORTS,6,,no,C161,labels_contradicts_part2.csv
+145,2,09a04aa3e83b236f,CONTRADICTS,6,,no,C162,labels_contradicts_part2.csv
+146,2,3b23bacf5cf929a5,CANT_JUDGE,6,,no,C163,labels_contradicts_part2.csv
+147,2,e8a66bf362582094,NOT_ADDRESSED,6,,no,C164,labels_contradicts_part2.csv
+148,2,a764d159a70b1f3d,NOT_ADDRESSED,6,,no,C165,labels_contradicts_part2.csv
+149,2,0ae3d7c771e89e6d,SUPPORTS,6,,no,C166,labels_contradicts_part2.csv
+150,2,4e6f1986975f3dac,NOT_ADDRESSED,6,this actually hapenned but i think this source doesn't talk about it it obviously is not a 3 tho id say a 4,no,C167,labels_contradicts_part2.csv
+151,2,db9e07b36f0743b6,CANT_JUDGE,6,,no,C168,labels_contradicts_part2.csv
+152,2,16f4be4485cf7c0f,CANT_JUDGE,6,,no,C169,labels_contradicts_part2.csv
+153,2,e8d125d801d9fcfd,NOT_ADDRESSED,6,,no,C170,labels_contradicts_part2.csv
+154,2,b4738ff0cea31844,NOT_ADDRESSED,6,,no,C171,labels_contradicts_part2.csv
+155,2,7e112b15cc7122ea,SUPPORTS,6,,no,C172,labels_contradicts_part2.csv
+156,2,44e84fd7c3364abf,SUPPORTS,6,,no,C173,labels_contradicts_part2.csv
+157,2,761484434c8b85dd,CONTRADICTS,6,,no,C174,labels_contradicts_part2.csv
+158,2,6d8cf244ffd88484,NOT_ADDRESSED,6,,no,C175,labels_contradicts_part2.csv
+159,2,0f80e88d1ed663f8,NOT_ADDRESSED,6,,no,C176,labels_contradicts_part2.csv
+160,2,cca2c56d2443f4bf,CONTRADICTS,6,,no,C177,labels_contradicts_part2.csv
+161,2,a8403e3fa6d26f36,NOT_ADDRESSED,6,,no,C178,labels_contradicts_part2.csv
+162,2,c6566a0398a08ef9,CONTRADICTS,6,,no,C179,labels_contradicts_part2.csv
+163,2,cfbf35892a869eb0,NOT_ADDRESSED,6,,no,C181,labels_contradicts_part2.csv
+164,2,3bdf328a8a5652ea,NOT_ADDRESSED,6,,no,C182,labels_contradicts_part2.csv
+165,2,d66ae9c71634f101,CONTRADICTS,6,,no,C183,labels_contradicts_part2.csv
+166,2,f18f56b334a35e78,CONTRADICTS,6,,no,C186,labels_contradicts_part2.csv
+167,2,3f89898bfb2f66a0,CONTRADICTS,6,,no,C188,labels_contradicts_part2.csv
+168,2,98d6f4bac576ba47,SUPPORTS,6,,no,C189,labels_contradicts_part2.csv
+169,2,1f00800d0982027e,PARTIALLY_SUPPORTS,6,,no,C191,labels_contradicts_part2.csv
+170,2,8cc56dcfb16dc609,SUPPORTS,6,,no,C192,labels_contradicts_part2.csv
+171,2,dce5877b37bfc184,CANT_JUDGE,6,probably 3 but needs a lil more context judge it yourself,no,C193,labels_contradicts_part2.csv
+172,2,af5bdfa33c7084f1,NOT_ADDRESSED,6,this should be skipped tbh like everything with a snipet about something that isn't talked about,no,C194,labels_contradicts_part2.csv
+173,2,9c99adcbf2d4f4db,CANT_JUDGE,6,it says it comes from but the source says it makes its weird tbh we need more context,no,C195,labels_contradicts_part2.csv
+174,2,1516c8094c8a8a78,NOT_ADDRESSED,6,,no,C196,labels_contradicts_part2.csv
+175,2,4f151937c7bd0e11,NOT_ADDRESSED,6,,no,C197,labels_contradicts_part2.csv
+176,2,266d359272420627,CONTRADICTS,6,,no,C198,labels_contradicts_part2.csv
+177,2,7ee75b2303fb21e0,CONTRADICTS,6,,no,C199,labels_contradicts_part2.csv
+178,2,4ca11325e1dd0f72,NOT_ADDRESSED,6,,no,C200,labels_contradicts_part2.csv
+179,2,d4bb0a40d0cf9569,CANT_JUDGE,6,,no,C201,labels_contradicts_part2.csv
+180,2,00b885460ffe2b21,CANT_JUDGE,6,we need the cut off text before continuing but i would say either yes or opposite hard to tell,no,C202,labels_contradicts_part2.csv
+181,2,c2985ab6b022d888,CONTRADICTS,6,,no,C203,labels_contradicts_part2.csv
+182,2,0a883db06f4fa32f,NOT_ADDRESSED,6,,no,C205,labels_contradicts_part2.csv
+183,2,6285387bb90d5f0d,CANT_JUDGE,6,,no,C206,labels_contradicts_part2.csv
+184,2,dc662b36ad5c4673,PARTIALLY_SUPPORTS,6,,no,C207,labels_contradicts_part2.csv
+185,2,3f895c2148657fe2,SUPPORTS,6,,no,C208,labels_contradicts_part2.csv
+186,2,cb878fe9a154541f,SUPPORTS,6,,no,C209,labels_contradicts_part2.csv
+187,2,041d7e2e377a8a86,CONTRADICTS,6,,no,C210,labels_contradicts_part2.csv
+188,2,3dcd6d2392ca8c15,SUPPORTS,6,,no,C211,labels_contradicts_part2.csv
+189,2,6808a6b37f0d8f2a,NOT_ADDRESSED,6,,no,C213,labels_contradicts_part2.csv
+190,2,87cbe5d71b436737,SUPPORTS,6,,no,C214,labels_contradicts_part2.csv
+191,2,f3114b0826bb0186,CONTRADICTS,6,,no,C215,labels_contradicts_part2.csv
+192,2,c4cf08a5538121ac,PARTIALLY_SUPPORTS,6,,no,C216,labels_contradicts_part2.csv
+193,2,f71cc0b407a1231e,SUPPORTS,6,,no,C217,labels_contradicts_part2.csv
+194,2,45df3d69f6bec027,NOT_ADDRESSED,6,,no,C218,labels_contradicts_part2.csv
+195,2,8dc7c64f967baa33,CANT_JUDGE,6,,no,C219,labels_contradicts_part2.csv
+196,2,aaa72c2a918f761b,CONTRADICTS,6,,no,C220,labels_contradicts_part2.csv
+197,2,c5ae2782454ffad2,UNRELATED,6,either i didn't understand or this is a different doc entirely,no,C221,labels_contradicts_part2.csv
+198,2,5f1262d33b5beb84,CANT_JUDGE,6,i mean its weird its cited but the entire paper is disproving the claim ? but disproving with talk not facts this is nowhere near medical or scientific bases,no,C222,labels_contradicts_part2.csv
+199,2,da9889f4bb02065a,CONTRADICTS,6,,no,C223,labels_contradicts_part2.csv
+200,2,871d9379857a1c64,SUPPORTS,6,,no,C225,labels_contradicts_part2.csv
+201,2,aebf8b89819221f6,PARTIALLY_SUPPORTS,6,,no,C226,labels_contradicts_part2.csv
+202,2,b15a005a81ac20ab,CANT_JUDGE,6,,no,C227,labels_contradicts_part2.csv
+203,2,17aed631c4020bb3,CONTRADICTS,6,,no,C229,labels_contradicts_part2.csv
+204,2,c5640b0eee707279,SUPPORTS,6,,no,C230,labels_contradicts_part2.csv
+205,2,91ed3607466821fc,NOT_ADDRESSED,6,,no,C231,labels_contradicts_part2.csv
+206,2,03935af09d6c7c43,CONTRADICTS,6,,no,C232,labels_contradicts_part2.csv
+207,2,84faf6359c2af302,CONTRADICTS,6,,no,C233,labels_contradicts_part2.csv
+208,2,d7a25d0044690d8d,CONTRADICTS,6,i can't know if H17 and N10 are combinations of H1 16 and N1 11 if they are then its 3 if it isn't then idk silent i guess,no,C234,labels_contradicts_part2.csv
+209,2,ef085bc6cebafd12,CONTRADICTS,6,,no,C235,labels_contradicts_part2.csv
+210,2,b43f6cc19325aa30,CANT_JUDGE,6,,no,C236,labels_contradicts_part2.csv
+211,2,7512d1029c3f88ab,SUPPORTS,6,,no,C237,labels_contradicts_part2.csv
+212,2,6b348e2dbaaeff2f,CONTRADICTS,6,more often mutated meaning ? but id say 3,no,C239,labels_contradicts_part2.csv
+213,2,048dfc0663639c57,CONTRADICTS,6,,no,C240,labels_contradicts_part2.csv
+214,2,27ae898a1c0aff1d,CONTRADICTS,6,,no,C242,labels_contradicts_part2.csv
+215,2,8c9fda0287867aa0,SUPPORTS,6,,no,C244,labels_contradicts_part2.csv
+216,2,d6e848a3b9b88760,CONTRADICTS,6,,no,C245,labels_contradicts_part2.csv
+217,2,a2a1f0222699c726,PARTIALLY_SUPPORTS,6,,no,C246,labels_contradicts_part2.csv
+218,2,59e074f73386d47c,NOT_ADDRESSED,6,,no,C247,labels_contradicts_part2.csv
+219,2,5da2a54f1d337c77,PARTIALLY_SUPPORTS,6,,no,C248,labels_contradicts_part2.csv
+220,2,85dac05a24e43f3e,SUPPORTS,6,,no,C250,labels_contradicts_part2.csv
+221,2,92bf1f7fd0b7aa49,CANT_JUDGE,6,,no,C251,labels_contradicts_part2.csv
+222,2,8dd7549da4782b1c,CONTRADICTS,6,,no,C252,labels_contradicts_part2.csv
+223,2,201c152afc79edeb,NOT_ADDRESSED,6,,no,C253,labels_contradicts_part2.csv
+224,2,1e19b152725ce764,NOT_ADDRESSED,6,,no,C254,labels_contradicts_part2.csv
+225,2,1915905d88547567,SUPPORTS,6,,no,C255,labels_contradicts_part2.csv
+226,2,3013aff98aebc640,CONTRADICTS,6,,no,C256,labels_contradicts_part2.csv
+227,2,be23545f874de7b9,CONTRADICTS,6,,no,C257,labels_contradicts_part2.csv
+228,2,382994a31de94ed5,NOT_ADDRESSED,6,,no,C258,labels_contradicts_part2.csv
+229,2,acf9dcc311c9ebb2,PARTIALLY_SUPPORTS,6,,no,C259,labels_contradicts_part2.csv
+230,2,9c0de5de1c459e92,NOT_ADDRESSED,6,,no,C260,labels_contradicts_part2.csv
+231,2,4e14b198b1e3153f,SUPPORTS,6,,no,C262,labels_contradicts_part2.csv
+232,2,9a0f61869e66c8ff,SUPPORTS,6,,no,C263,labels_contradicts_part2.csv
+233,2,04f41912399b1bf9,PARTIALLY_SUPPORTS,6,,no,C264,labels_contradicts_part2.csv
+234,2,4155ff96a93ab73c,CONTRADICTS,6,,no,C265,labels_contradicts_part2.csv
+235,2,df7d534a12bc2990,CANT_JUDGE,6,,no,C266,labels_contradicts_part2.csv
+236,2,3fbf180b0a90d37f,SUPPORTS,6,,no,C267,labels_contradicts_part2.csv
+237,2,80d78a321e267e0b,CANT_JUDGE,6,,no,C268,labels_contradicts_part2.csv
+238,2,1c5239e094b1f847,CONTRADICTS,6,,no,P05,labels_contradicts_part2.csv
+239,2,8364007841de0178,CONTRADICTS,6,,no,P07-1,labels_contradicts_part2.csv
+240,2,eb5faeac50757071,CONTRADICTS,6,,no,P07-2,labels_contradicts_part2.csv
+241,2,d1895ea63088d81e,PARTIALLY_SUPPORTS,6,,no,P11,labels_contradicts_part2.csv
+242,2,7b7b82f129d49b05,CANT_JUDGE,6,,no,P18,labels_contradicts_part2.csv
+243,2,e7763c1db7003ce1,CANT_JUDGE,6,,no,P23,labels_contradicts_part2.csv
+244,2,d8eb90e8dc992812,CONTRADICTS,6,spit test is non invasive,no,P29,labels_contradicts_part2.csv
+245,2,bbe5f46310dd92cc,CANT_JUDGE,6,,no,S005,labels_contradicts_part2.csv
+246,2,429455f2257e9205,SUPPORTS,6,,no,S013-1,labels_contradicts_part2.csv
+247,2,70b0fb722dcc06d0,CONTRADICTS,6,,no,S013-2,labels_contradicts_part2.csv
+248,2,009b027b53a3d637,CONTRADICTS,6,,no,S026,labels_contradicts_part2.csv
+249,2,1a8bdced515c1967,CANT_JUDGE,6,ill trust you with this one,no,S037,labels_contradicts_part2.csv
+250,2,869512e0005b5465,SUPPORTS,6,,no,S039-1,labels_contradicts_part2.csv
+251,2,d757cae4541f4ef1,SUPPORTS,6,,no,S039-2,labels_contradicts_part2.csv
+252,2,1307315b82f5e624,NOT_ADDRESSED,6,,no,S047,labels_contradicts_part2.csv
+253,2,c0ee5ec9e6a91200,SUPPORTS,6,,no,S049,labels_contradicts_part2.csv
+254,2,961dad762ed918d3,NOT_ADDRESSED,6,,no,S053,labels_contradicts_part2.csv
+255,2,2cb5641a533cf0f0,CONTRADICTS,6,,no,S055,labels_contradicts_part2.csv
+256,2,43cd4223bdf4cda0,SUPPORTS,6,,no,S058,labels_contradicts_part2.csv
+257,2,185ee30a5711b146,CANT_JUDGE,6,,no,S060,labels_contradicts_part2.csv
+258,2,1815266dc85c0253,CONTRADICTS,6,,no,S071,labels_contradicts_part2.csv
+259,2,6aa5049b62244898,CONTRADICTS,6,debatable,no,S076,labels_contradicts_part2.csv
+260,2,67297cc037af5618,CONTRADICTS,6,,no,S078-1,labels_contradicts_part2.csv
+261,2,0dc90ee0e4c7a403,NOT_ADDRESSED,6,,no,S078-2,labels_contradicts_part2.csv
+262,2,9e2b74e7b7bc0e07,CANT_JUDGE,6,,no,S078-3,labels_contradicts_part2.csv
+263,2,775ae27fe896d16d,PARTIALLY_SUPPORTS,6,,no,S081,labels_contradicts_part2.csv
+264,2,58b4903b3106d62d,CONTRADICTS,6,,no,S085,labels_contradicts_part2.csv
+265,2,3b20d90c53b2e7d3,PARTIALLY_SUPPORTS,6,,no,S086,labels_contradicts_part2.csv
+266,2,d3abd1655908e487,,6,can't tell because one talks about sport,no,S092,not answered (blank in file)
+267,2,4a44b9dd0321a15a,PARTIALLY_SUPPORTS,6,,no,S097,labels_contradicts_part2.csv
+268,2,6c705fb5eef34cfa,CONTRADICTS,6,,no,S101,labels_contradicts_part2.csv
+269,2,ef3ccd2e129e4d5c,NOT_ADDRESSED,6,,no,S102-1,labels_contradicts_part2.csv
+270,2,02187b93d2ea5858,NOT_ADDRESSED,6,,no,S102-2,labels_contradicts_part2.csv
+271,2,599c0ce942c18db9,CANT_JUDGE,6,,no,S103,labels_contradicts_part2.csv
+272,2,47a2ae0b449f2bcd,CONTRADICTS,6,,no,S105,labels_contradicts_part2.csv
+273,2,57c433f5e79b988d,SUPPORTS,6,,no,S106,labels_contradicts_part2.csv
+274,2,44ba35be2b8b64aa,CONTRADICTS,6,,no,S111,labels_contradicts_part2.csv
+275,2,41eca2382651ff51,CANT_JUDGE,6,,no,S112,labels_contradicts_part2.csv
+276,2,ff75701a3d80f248,CONTRADICTS,6,,no,S114,labels_contradicts_part2.csv
+277,2,034fddc8c5fd5cf0,CANT_JUDGE,6,u said its against the view in wikipedia buut i don't see where maybe im missing some info,no,S115,labels_contradicts_part2.csv
+278,2,7b6a15094bb8cc57,NOT_ADDRESSED,6,,no,S120-1,labels_contradicts_part2.csv
+279,2,ed421764c6e8abb9,NOT_ADDRESSED,6,,no,S120-2,labels_contradicts_part2.csv
+280,2,be459c0632b366e0,CANT_JUDGE,6,,no,S122,labels_contradicts_part2.csv
+281,2,6a8543b3e1f0c620,CONTRADICTS,6,,no,S125,labels_contradicts_part2.csv
+282,2,c4b730df92cabd55,CONTRADICTS,6,,no,S126,labels_contradicts_part2.csv
+283,2,eebc7b804a79b989,NOT_ADDRESSED,6,,no,S128,labels_contradicts_part2.csv
+284,2,744d90121f338de2,CANT_JUDGE,6,,no,S138-1,labels_contradicts_part2.csv
+285,2,b3488bd308858d11,NOT_ADDRESSED,6,,no,S138-2,labels_contradicts_part2.csv
+286,2,e8626c115507dea0,CANT_JUDGE,6,,no,S138-3,labels_contradicts_part2.csv
+287,2,e1d3f7ef3ca00452,CANT_JUDGE,6,,no,S138-4,labels_contradicts_part2.csv
+288,2,14a621e7a6502652,NOT_ADDRESSED,6,,no,S140,labels_contradicts_part2.csv
+289,2,6c8f23e89fecd435,SUPPORTS,6,,no,S143,labels_contradicts_part2.csv
+290,2,74da2cb9375d3787,SUPPORTS,6,,no,S153,labels_contradicts_part2.csv
+291,2,a8ecd50d8178efff,CONTRADICTS,6,,no,S154,labels_contradicts_part2.csv
+292,2,20f8bae4a0fa8199,NOT_ADDRESSED,6,,no,S157,labels_contradicts_part2.csv
+293,2,445f347a54f4f0a6,NOT_ADDRESSED,6,,no,S162-1,labels_contradicts_part2.csv
+294,2,63df524aa1e89d4c,NOT_ADDRESSED,6,,no,S162-2,labels_contradicts_part2.csv
+295,2,7219adf3d55e7b3c,CONTRADICTS,6,,no,S162-3,labels_contradicts_part2.csv
+296,2,cc4f0ef1a8664e86,CONTRADICTS,6,,no,S162-4,labels_contradicts_part2.csv
+297,2,f3f3adb903adbe90,CANT_JUDGE,6,,no,S164,labels_contradicts_part2.csv
+298,2,facd09758c22bb8b,SUPPORTS,6,,no,S169,labels_contradicts_part2.csv
+299,2,a40d8fc4f7bed2d5,CANT_JUDGE,6,,no,S177,labels_contradicts_part2.csv
+300,2,7644d2dcedf024ce,SUPPORTS,6,,no,S183,labels_contradicts_part2.csv
+301,2,dab1bcd811015688,CONTRADICTS,6,,no,S184,labels_contradicts_part2.csv
+302,2,8a916407e221b274,PARTIALLY_SUPPORTS,6,,no,S186,labels_contradicts_part2.csv
+303,2,1dc3161f247c184c,SUPPORTS,6,,no,S194-1,labels_contradicts_part2.csv
+304,2,3e7adb2d5fdf5879,SUPPORTS,6,,no,S194-2,labels_contradicts_part2.csv
+305,2,fc5d830cad53bdd3,CANT_JUDGE,6,,no,S195,labels_contradicts_part2.csv
+306,2,f9605188dc7201f4,CANT_JUDGE,6,,no,S196,labels_contradicts_part2.csv
