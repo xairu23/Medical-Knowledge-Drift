@@ -80,7 +80,7 @@ Only the first five are "graded".
 | `answer_source` | Where the saved answer came from. |
 
 **`blind_check.csv`** (240 rows): the earlier 240-card deck, in which the model's verdict was hidden. 89 cards were answered.
-Columns: `pair_id`, `my_answer`, `in_flagged_pairs`, `in_review_cards`, `review_card_numbers`, `blind_id`, `model_stratum` (the model's label, hidden during the check), `comment`.
+Columns: `pair_id`, `my_answer`, `in_flagged_pairs`, `in_review_cards`, `review_card_numbers`, `blind_id`, `model_stratum` (the model's label, hidden during the check), `comment`, `answer_origin` (see the note on the initial check under `summary/`).
 
 The options the blind-check tool showed, quoted from its code:
 
@@ -104,7 +104,7 @@ const NM=[["YES","The source says this"],["PART","Says some of it, not all"],["O
 | `initial_contradiction_check.csv` | Initial human review, 4.3 | The 28 contradiction cards answered in `blind_check.csv`. See the note below. |
 | `public_benchmark_as_reported.csv` | Section 4.4 | Copied from the paper's text. The per-question benchmark files are not included. |
 
-**Note on the initial check.** The paper reports 11 direct conflicts, 15 not direct conflicts and 2 unjudgeable, and states that an AI assistant assigned the five-way labels for the 15. The saved labels file holds 8 `SUPPORTS`, 5 `NOT_ADDRESSED` and 2 `PARTIALLY_SUPPORTS` for those cards. It does not record who chose each of those labels, so do not treat them as confirmed independent human labels.
+**Note on the initial check.** Of the 28 contradiction cards answered, the reviewer judged 11 direct conflicts, 15 not direct conflicts and 2 unjudgeable. For the 15, the finer label (8 `SUPPORTS`, 5 `NOT_ADDRESSED`, 2 `PARTIALLY_SUPPORTS`) may have been assigned by an AI assistant, as the paper states; the saved files do not record who chose each one. Read those 15 as "not a direct conflict", not as confirmed human five-way labels.
 
 ### `models.md`
 
