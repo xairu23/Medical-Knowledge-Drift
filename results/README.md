@@ -66,7 +66,7 @@ Only the first five are "graded".
 
 **`flagged_pairs.csv`** (337 rows): every pair labelled `CONTRADICTS` at least once. `pair_id`, `page_title`, `citation_number` (all instances, separated by `;`), `number_of_instances`, `number_of_CONTRADICTS_labels`, `models_used` (models on all instances of the pair, with counts). Of these, 249 had `CONTRADICTS` in every instance.
 
-**`review_cards.csv`** (306 rows): the author's review of flagged pairs. It was **not blind** (the reviewer knew each pair had been flagged), and it is **not included in the paper's results**.
+**`review_cards.csv`** (306 rows): the author's review of flagged pairs. It was **not blind** (the reviewer knew each pair had been flagged). The individual review records are published here, and their aggregate results are reported in the paper (Table 5).
 
 | Column | Meaning |
 |---|---|
